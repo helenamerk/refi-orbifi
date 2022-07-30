@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "author": "Cyrus of Eden",
   "scripts": {
-    "dev": "blitz dev",
-    "build": "blitz build",
-    "start": "blitz start",
+    "dev": "node init && blitz dev",
+    "build": "node init && blitz build",
+    "start": "node init && blitz start",
     "studio": "blitz prisma studio",
     "lint": "eslint --ignore-path .gitignore --ext .js,.ts,.tsx .",
     "test": "jest --passWithNoTests",
